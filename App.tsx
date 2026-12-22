@@ -1,7 +1,6 @@
-
 import { StatusBar, useColorScheme } from 'react-native';
-import { SafeAreaProvider } from 'react-native-safe-area-context';
-import Task17 from './Tasks/Task17/Task17';
+import { SafeAreaProvider, SafeAreaView } from 'react-native-safe-area-context';
+import Task18 from './Tasks/Task18/Task18';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
@@ -9,7 +8,9 @@ function App() {
   return (
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <Task17 />
+      <SafeAreaView style={{ flex: 1 }}>
+        <Task18 />
+      </SafeAreaView>
     </SafeAreaProvider>
   );
 }
